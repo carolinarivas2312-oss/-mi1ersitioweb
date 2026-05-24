@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morat - Mi Primer Sitio Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <img src="morat.png"  id="Imagen1">
+
+    <h1>Morat</h1>
+
+    <p>
+        Morat es una banda colombiana de pop latino y folk pop originaria de Bogotá,
+        fundada en el año 2015. Está integrada por Juan Pablo Isaza (voz y guitarra),
+        Juan Pablo Villamil (voz, banjo y guitarra), Simón Vargas (voz y bajo) y
+        Martín Vargas (batería y percusión). La agrupación alcanzó reconocimiento
+        internacional con el sencillo "Cómo te atreves", y desde entonces ha publicado
+        álbumes muy exitosos como "Sobre el amor y sus efectos secundarios" (2016),
+        "Balas perdidas" (2018), "¿A dónde vamos?" (2021) y "Si ayer fuera hoy" (2023).
+        Sus canciones, caracterizadas por letras románticas y melodías acústicas, han
+        logrado millones de reproducciones en plataformas digitales y los han llevado
+        a presentarse en escenarios de toda Latinoamérica, Estados Unidos y Europa.
+    </p>
+
+    <video controls width="420">
+        <source src="morat.mp4" type="video/mp4">
+        Tu navegador no soporta la reproducción de video.
+    </video>
+
+    <button id="botonGracias" onclick="document.getElementById('modalGracias').classList.add('mostrar')">
+        Click aquí
+    </button>
+
+    <div id="modalGracias" class="modal-fondo">
+        <div class="modal-caja">
+            <h2>¡Muchas gracias!</h2>
+            <p class="modal-texto">Gracias por visitar mi sitio web sobre Morat.<br>¡Espero que lo hayas disfrutado!</p>
+            <button class="modal-cerrar" onclick="document.getElementById('modalGracias').classList.remove('mostrar')">
+                Cerrar
+            </button>
+        </div>
+    </div>
+</body>
+</html>
